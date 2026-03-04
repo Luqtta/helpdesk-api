@@ -21,3 +21,13 @@ Este projeto simula um sistema simples de helpdesk onde usuários podem criar ti
 # Arquitetura
 
 O projeto segue uma arquitetura em camadas comum em aplicações backend Java.
+
+Controller  
+↓  
+Service  
+↓  
+Repository  
+↓  
+Database (PostgreSQL)
+
+Estrutura do projeto:
